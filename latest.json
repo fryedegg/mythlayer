@@ -1,8 +1,8 @@
 {
   "schema": "mythlayer-web-health/v2",
-  "checkedAt": "2026-12-06T11:54:19.522Z",
-  "runId": "47646196039",
-  "runUrl": "https://github.com/fryedegg/mythlayer/actions/runs/47646196039",
+  "checkedAt": "2026-12-07T13:25:33.988Z",
+  "runId": "47830223805",
+  "runUrl": "https://github.com/fryedegg/mythlayer/actions/runs/47830223805",
   "commit": "634d8ddd842dcb470ae1046504a9cc242a824b7a",
   "status": "passed",
   "verified": 66,
