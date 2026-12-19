@@ -1,14 +1,16 @@
 {
   "schema": "mythlayer-web-health/v2",
-  "checkedAt": "2026-12-18T09:36:26.586Z",
-  "runId": "50267631903",
-  "runUrl": "https://github.com/fryedegg/mythlayer/actions/runs/50267631903",
+  "checkedAt": "2026-12-19T09:13:28.951Z",
+  "runId": "50469346670",
+  "runUrl": "https://github.com/fryedegg/mythlayer/actions/runs/50469346670",
   "commit": "634d8ddd842dcb470ae1046504a9cc242a824b7a",
   "status": "passed",
-  "verified": 66,
+  "verified": 65,
   "failed": 0,
-  "unverified": 0,
-  "externalUnverified": 0,
+  "unverified": 1,
+  "externalUnverified": 1,
   "recovered": 0,
-  "names": []
+  "names": [
+    "public itch page available"
+  ]
 }
